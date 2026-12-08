@@ -1,0 +1,220 @@
+============================================================
+1. DATASET OVERVIEW
+============================================================
+Films: 106,999   Years: 1920-2026
+Films with a rating: 95,379  (with >=1000 votes: 35,550)
+Films with budget & worldwide gross (USD): 10,225
+Mean rating 6.07, median 6.2, std 1.11
+Median runtime: 93 min
+
+============================================================
+2. RATINGS AND RUNTIME BY DECADE
+============================================================
+        films  mean_rating  median_runtime  mean_votes
+decade                                                
+1920     9998         6.01            67.0      235.91
+1930     9999         6.08            76.0      735.93
+1940     9999         6.20            85.0     1156.36
+1950    10002         6.24            90.0     1882.22
+1960    10001         6.11            93.0     2539.82
+1970     9997         5.91            94.0     4267.91
+1980     9998         5.90            95.0     8021.21
+1990    10003         5.89            97.0    17300.11
+2000     9999         6.06            98.0    33136.12
+2010    10003         6.21            99.0    40189.76
+2020     6000         6.12           102.0    22883.10
+
+============================================================
+3. GENRES (films with >=1000 votes for rating)
+============================================================
+             films  mean_rating  median_roi  median_gross_ww_musd
+genres                                                           
+Drama        60878         6.58        0.85                  1.11
+Comedy       30987         6.27        1.35                  2.90
+Romance      20463         6.47        1.03                  1.78
+Thriller     15422         6.07        1.11                  2.12
+Crime        14764         6.40        0.94                  2.56
+Action       13529         6.09        1.41                  7.61
+Adventure     9796         6.23        1.82                 14.78
+Horror        8810         5.49        1.49                  0.93
+Mystery       7806         6.18        1.11                  2.15
+Western       5599         6.43        0.50                  1.02
+Fantasy       5379         6.18        1.73                  8.65
+Documentary   4961         7.27        0.58                  0.08
+Family        4821         6.31        2.09                 15.26
+Sci-Fi        4619         5.77        1.58                  8.04
+War           4591         6.80        0.67                  1.40
+Musical       4271         6.58        1.15                  2.68
+History       3647         6.91        0.72                  1.04
+Music         3449         6.68        1.16                  0.82
+Biography     3332         6.94        1.02                  1.25
+Animation     2015         6.73        2.31                  9.98
+Sport         1825         6.48        1.20                  2.71
+Film-Noir      985         6.85        0.00                  0.00
+
+============================================================
+4. BUDGET vs GROSS
+============================================================
+Films used: 10,031
+Correlation of log10(budget) and log10(worldwide gross): 0.71
+Fit: log10(gross) = 1.50 * log10(budget) + -3.76
+Share of films whose worldwide gross exceeded budget: 51%
+Median gross/budget ratio: 1.04
+
+Top 10 gross/budget ratios (budget >= $1M):
+                             title  release_year  budget_usd  gross_ww_usd   roi
+   Snow White and the Seven Dwarfs        1937.0   1499000.0   185100088.0 123.5
+                  The Devil Inside        2012.0   1000000.0   101758490.0 101.8
+                Gone with the Wind        1939.0   3977000.0   402382193.0 101.2
+     The Rocky Horror Picture Show        1975.0   1200000.0   120759466.0 100.6
+                               Saw        2004.0   1200000.0   104045735.0  86.7
+              Saturday Night Fever        1977.0   3000000.0   237113184.0  79.0
+        E.T. the Extra-Terrestrial        1982.0  10500000.0   797307407.0  75.9
+          My Big Fat Greek Wedding        2002.0   5000000.0   368744044.0  73.7
+                    The Full Monty        1997.0   3500000.0   257938649.0  73.7
+Star Wars: Episode IV - A New Hope        1977.0  11000000.0   775398507.0  70.5
+
+Median gross/budget ratio in 2000s-2020s decades: 1.14; 1980s-90s: 1.04
+
+============================================================
+5. WHAT GOES WITH A HIGH RATING?  (correlations, films with >=1000 votes)
+============================================================
+metascore            0.71
+runtime_minutes      0.29
+award_wins           0.26
+log_votes            0.23
+award_nominations    0.22
+log_budget           0.10
+log_gross            0.03
+genre_count         -0.02
+
+============================================================
+6. DIRECTORS (>=5 films, each with >=1000 votes)
+============================================================
+Top 10 by mean rating:
+                         films  mean_rating  total_gross_musd
+main_director                                                
+Sibi Malayil                 8         8.35              0.18
+Sathyan Anthikad             5         8.32              0.00
+Singeetam Srinivasa Rao      6         8.22              5.49
+Christopher Nolan           13         8.18           8064.08
+Haruo Sotozaki               7         8.16            615.51
+K. Balachander               5         8.12              0.00
+Vetrimaaran                  7         8.09              1.17
+Masaki Kobayashi             9         8.04              0.02
+Gulzar                       7         8.03              0.00
+Zoltán Fábri                 5         7.98              0.00
+
+============================================================
+7. PARENTAL GUIDE: VIOLENCE & SEX/NUDITY vs RATING AND GROSS
+============================================================
+
+violence_gore_severity:
+                        films  mean_rating  median_gross_musd
+violence_gore_severity                                       
+none                     4649         6.59               2.51
+mild                    10165         6.39               4.60
+moderate                 8231         6.19               4.06
+severe                   4775         6.07               3.02
+
+sex_nudity_severity:
+                     films  mean_rating  median_gross_musd
+sex_nudity_severity                                       
+none                 10036         6.46               3.89
+mild                 11689         6.26               4.12
+moderate              5438         6.19               2.46
+severe                1232         6.04               1.51
+
+profanity_severity:
+                    films  mean_rating  median_gross_musd
+profanity_severity                                       
+none                 6495         6.60               2.00
+mild                10030         6.30               5.27
+moderate             7461         6.15               3.42
+severe               3567         6.14               3.32
+
+============================================================
+8. COUNTRIES AND LANGUAGES
+============================================================
+                 films  mean_rating
+primary_country                    
+United States    41221         5.89
+United Kingdom    8290         6.10
+France            6667         6.15
+India             6489         6.61
+Italy             5697         5.71
+Japan             4596         6.57
+Germany           3449         6.17
+Mexico            3054         6.32
+Spain             2570         5.66
+Canada            1992         5.68
+
+============================================================
+9. RELEASE MONTH vs WORLDWIDE GROSS (films with gross, 1990+)
+============================================================
+       films  median_gross_musd  mean_gross_musd
+month                                           
+1       2592                0.7             16.5
+2       1764                1.4             26.3
+3       1860                0.8             27.8
+4       1744                0.5             30.8
+5       2322                1.3             37.5
+6       1429                0.9             62.3
+7       1265                2.7             58.0
+8       1873                1.7             22.6
+9       3828                1.1             17.0
+10      1948                0.8             24.8
+11      1228                1.9             53.6
+12      1081                9.9             74.7
+
+============================================================
+10. AWARDS
+============================================================
+           films  mean_rating
+has_award                    
+False      16684         5.91
+True       18866         6.73
+
+Most award wins:
+                            title  release_year  award_wins  award_nominations  imdb_rating
+Everything Everywhere All at Once        2022.0         408                382          7.7
+                      Oppenheimer        2023.0         370                378          8.2
+                          Sinners        2025.0         348                506          7.5
+         One Battle After Another        2025.0         316                549          7.6
+                         Parasite        2019.0         309                261          8.5
+             The Power of the Dog        2021.0         291                320          6.8
+                             Roma        2018.0         256                230          7.6
+                        Nomadland        2020.0         254                160          7.3
+                       La La Land        2016.0         247                316          8.0
+               Mad Max: Fury Road        2015.0         246                240          8.1
+
+============================================================
+11. TOP-RATED FILMS (>=25,000 votes)
+============================================================
+                                            title  release_year  imdb_rating  imdb_votes primary_genre
+                         The Shawshank Redemption        1994.0          9.3   3261911.0         Drama
+                                    The Godfather        1972.0          9.2   2270502.0         Crime
+                           You Can See Everything        2026.0          9.1     30525.0   Documentary
+                                  The Chaos Class        1975.0          9.1     46959.0        Comedy
+                                  The Dark Knight        2008.0          9.1   3248010.0         Crime
+                            The Godfather Part II        1974.0          9.0   1522723.0         Crime
+                                 Schindler's List        1993.0          9.0   1612448.0     Biography
+                                     12 Angry Men        1957.0          9.0   1007500.0         Crime
+    The Lord of the Rings: The Return of the King        2003.0          9.0   2206375.0     Adventure
+                 Attack on Titan: The Last Attack        2024.0          8.9     40445.0     Animation
+         David Attenborough: A Life on Our Planet        2020.0          8.9     36533.0   Documentary
+The Lord of the Rings: The Fellowship of the Ring        2001.0          8.9   2250575.0     Adventure
+                                       Fight Club        1999.0          8.8   2681069.0         Crime
+            The Lord of the Rings: The Two Towers        2002.0          8.8   1995593.0     Adventure
+                                     Forrest Gump        1994.0          8.8   2551271.0         Drama
+
+============================================================
+12. SIMPLE MODEL: PREDICT IMDb RATING (linear regression, numpy only)
+============================================================
+Train films (<2010): 22,894   Test films (>=2010): 12,644
+  coef intercept           4.561
+  coef log_votes           0.243
+  coef runtime_minutes     0.009
+  coef genre_count        -0.044
+  coef award_wins          0.030
+Test R^2: 0.012   Test RMSE: 1.073

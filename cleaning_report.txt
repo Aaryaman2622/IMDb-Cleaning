@@ -1,0 +1,25 @@
+[1] Loaded 107 files -> 107,000 rows, 49 columns kept
+[2] Removed 1 duplicate imdb_id rows
+[2b] Dropped 0 rows with missing title/id
+[3] Converted numeric, boolean and date columns
+[4] runtime outside (0, 600] min set to missing: 14
+[4] imdb_rating outside 1-10 set to missing: 0
+[4] ratings with 0 votes set to missing: 11,620
+[4] Non-positive money values set to missing
+[5] budget_usd: kept 15,656 of 19,965 figures (non-USD set aside)
+[5] gross_us_usd: kept 21,176 of 21,181 figures (non-USD set aside)
+[5] gross_ww_usd: kept 27,030 of 27,066 figures (non-USD set aside)
+[5] opening_us_usd: kept 18,209 of 18,209 figures (non-USD set aside)
+[6] Converted JSON list columns to 'A|B|C' text
+[7] Added helper columns. Final: 106,999 rows (from 107,000), 55 columns
+[8] Saved movies_clean.csv
+
+Missing values in key columns (%):
+    imdb_rating       10.9
+    metascore         82.9
+    runtime_minutes    7.0
+    budget_usd        85.4
+    gross_ww_usd      74.7
+    genres             4.1
+    directors          0.6
+    plot              10.2
